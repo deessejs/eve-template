@@ -7,7 +7,7 @@
   "version": "1.0.0",
   "type": "template:agent",
   "author": "DeesseJS <hello@deessejs.com>",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "category": "ai-agent",
   "labels": [
     "ai",
