@@ -1,0 +1,54 @@
+{
+  "$schema": "https://app.deessejs.com/schema/template/v1.json",
+  "formatVersion": 1,
+  "name": "eve-template",
+  "title": "Eve Starter",
+  "description": "Starter template for building, running, and shipping AI agents with eve (by Vercel).",
+  "version": "1.0.0",
+  "type": "template:agent",
+  "author": "DeesseJS <hello@deessejs.com>",
+  "license": "Apache-2.0",
+  "category": "ai-agent",
+  "labels": [
+    "ai",
+    "agent",
+    "eve",
+    "vercel"
+  ],
+  "source": {
+    "repo": "deessejs/eve-template"
+  },
+  "includes": [
+    "**/*"
+  ],
+  "excludes": [
+    "deesse-template.json",
+    ".claude/**",
+    ".codex/**",
+    ".github/ISSUE_TEMPLATE/**",
+    ".github/CODEOWNERS",
+    ".github/FUNDING.yml",
+    ".changeset/readme-redesign.md",
+    "docs/**",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/.next/**",
+    "**/.turbo/**",
+    "**/coverage/**",
+    "**/.DS_Store",
+    ".env",
+    "**/.env",
+    ".env.local",
+    "**/.env.local",
+    ".env.*.local",
+    "**/.env.*.local",
+    ".env.development",
+    "**/.env.development",
+    ".env.production",
+    "**/.env.production",
+    ".env.test",
+    "**/.env.test"
+  ]
+}
