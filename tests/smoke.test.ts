@@ -40,9 +40,9 @@ describe("project structure", () => {
   it("ships the changesets bootstrap", () => {
     expect(existsSync(resolve(ROOT, ".changeset/config.json"))).toBe(true);
     expect(existsSync(resolve(ROOT, ".changeset/README.md"))).toBe(true);
-    // The starter includes the Changesets setup, but not the template repo's
-    // historical release entry. Contributors add a fresh changeset per PR.
-    expect(existsSync(resolve(ROOT, ".changeset/readme-redesign.md"))).toBe(false);
+    const config = JSON.parse(readFileSync(resolve(ROOT, ".changeset/config.json"), "utf8")) as { baseBranch: string };
+    expect(config.baseBranch).toBe("main");
+    expect(readFileSync(resolve(ROOT, ".changeset/README.md"), "utf8").trim().length).toBeGreaterThan(0);
   });
 });
 
